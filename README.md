@@ -1,91 +1,68 @@
-👋 Hi, I'm Mohammed Khalil
+# Mohamed Khalil Ibrahim
 
-🎯 Aspiring Data Analyst | BI Developer  
-I turn raw data into clear business insights using **Power BI, Excel, SQL, and Python**.
+**Data Analyst | Business Intelligence Developer | Power BI Developer**
 
-I specialize in building **interactive dashboards and data-driven business stories** that help stakeholders make smarter decisions.
+I turn messy data into clear insights. I build practical analytics solutions that transform raw data into reliable reports, interactive dashboards, and business-focused recommendations.
 
----
+I have around **3 years of hands-on experience through independent analytics and BI projects**, working with Power BI, SQL, Python, and Excel. My work includes data cleaning, exploratory analysis, data modeling, KPI development, and dashboard design. This project experience is separate from my formal IT role.
 
-## 🚀 What I Do
-- 📊 Build professional BI dashboards (Power BI & Excel)
-- 🔍 Analyze real-world datasets and extract actionable insights
-- 📈 Transform messy data into clear KPIs and trends
-- 🎯 Focus on business impact, not just visuals
+## Core Skills
 
----
+- **Business Intelligence:** Power BI, DAX, Power Query, Tableau, KPI design, interactive dashboards
+- **Data & Databases:** SQL, SQL Server, MySQL, PostgreSQL, data querying, ETL, data modeling, Star Schema
+- **Programming & Analysis:** Python, Pandas, NumPy, Matplotlib, Seaborn, exploratory data analysis
+- **Microsoft Excel:** Data cleaning, PivotTables, formulas, reporting, dashboard development
 
-## 🧠 Core Skills
-**Data Analysis:**  
-Power BI • Excel • SQL • Python • Data Cleaning • EDA  
+## Featured Projects
 
-**Business Intelligence:**  
-Dashboards • KPI Design • DAX • Data Modeling • Storytelling  
+### 1. Bank Customer Churn Analysis
+Analyzed customer churn patterns and key customer segments to identify retention opportunities.
+- Tools: Python, Pandas, data visualization, exploratory data analysis
+- [View repository](https://github.com/mohamedkhalil-data/Bank-Customer-Churn-Analysis-)
 
-**Tools:**  
-Power BI • Excel • Pandas • Matplotlib • Git • GitHub  
+### 2. Brazilian E-Commerce Analysis — Power BI
+Analyzed the Olist e-commerce dataset to explore sales, customer behavior, and operational performance.
+- Tools: Power BI, data modeling, DAX, Power Query
+- [View repository](https://github.com/mohamedkhalil-data/Brazilian-E-commerce-Analysis-Power-BI-)
 
----
+### 3. Sales Performance Dashboard — Power BI
+Built a dashboard to monitor sales, profit, quantity, and product performance, with an alert-style insight when profit is negative.
+- Tools: Power BI, DAX, data visualization
+- [View repository](https://github.com/mohamedkhalil-data/Sales-Performance-Dashboard)
 
-## 🚀 Featured Projects
+### 4. Sales Transactions Analysis
+Explored transaction-level sales data to identify revenue patterns and performance trends.
+- Tools: Python, Pandas, data analysis
+- [View repository](https://github.com/mohamedkhalil-data/Sales-Transactions-)
 
-### 📊 Superstore Sales Dashboard (Excel)
-Built an interactive Excel dashboard analyzing sales, profit, and category performance.  
-Used pivot tables, slicers, and KPI cards to highlight trends and top-performing segments.
-<p align="center">
-  <img src="https://raw.githubusercontent.com/midoelmasry12345/midoelmasry12345/main/superstore.png" width="48%" />
-  <img src="https://raw.githubusercontent.com/midoelmasry12345/midoelmasry12345/main/superstore2.png" width="48%" />
-</p>
----
+### 5. SQL-Based Product Sales Analysis
+Used SQL queries, joins, aggregations, and ranking to answer business questions about product sales.
+- Tools: SQL, MySQL
+- [View repository](https://github.com/mohamedkhalil-data/SQL-Based-Analysis-of-Product-Sales)
 
-### 📊 Brazilian E-Commerce  Datas by Olist Analysis (Power BI)
-Analyzed the Olist Brazilian e-commerce dataset to uncover customer and sales insights.  
-Identified low repeat customer rates, highlighting opportunities to improve retention and lifetime value.
-<p align="center">
-  <img src="https://raw.githubusercontent.com/midoelmasry12345/midoelmasry12345/main/brazil-dashboard.png" width="48%" />
-  <img src="https://raw.githubusercontent.com/midoelmasry12345/midoelmasry12345/main/sales-dashboard-3.png" width="48%" />
-</p>
----
+### 6. Superstore Sales Dashboard — Excel
+Created an interactive Excel dashboard to analyze sales, profit, and category performance using PivotTables and slicers.
+- Tools: Excel, PivotTables, dashboard design
+- [View repository](https://github.com/mohamedkhalil-data/Superstor-Sales-Dashboard-Excel-)
 
-## 📊 Sales Performance Dashboard (Power BI)
-A Power BI dashboard analyzing sales performance. It includes KPIs such as Total Sales, Total Profit, Quantity Sold, and product rankings. 
-An actionable insight message is added to automatically trigger when profit drops below 0 to quickly highlight loss-making products and support better decisions.
+## Education
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/midoelmasry12345/midoelmasry12345/main/sales-dashboard-1.png" width="48%" />
-  <img src="https://raw.githubusercontent.com/midoelmasry12345/midoelmasry12345/main/sales-dashboard-2.png" width="48%" />
-</p>
----
+- Bachelor's Degree in Tourism and Hotels Management — Minia University
+- Higher Diploma in Computer Science — Faculty of Science, Minia University
 
-### 🧮 SQL Sales Analysis
-Conducted SQL-based analysis on product sales data to identify revenue drivers and trends.  
-Used joins, aggregations, and filtering to generate business insights from raw datasets.
-<p align="center">
-  <img src="https://raw.githubusercontent.com/midoelmasry12345/midoelmasry12345/main/SQL1.png" width="48%" />
-  <img src="https://raw.githubusercontent.com/midoelmasry12345/midoelmasry12345/main/SQL2.png" width="48%" />
-</p>
+## Languages
 
----
+- Arabic — Native
+- English — Professional Working
+- German — Intermediate
 
-## 📈 What I'm Currently Learning
-- Advanced DAX & Data Modeling  
-- SQL for analytics  
-- Python for data automation  
-- End-to-end analytics projects  
+## Connect
+
+- **Portfolio:** [mohamedkhalil-data.github.io/portfolio](https://mohamedkhalil-data.github.io/portfolio/)
+- **LinkedIn:** [linkedin.com/in/mohamedkhalil-profile](https://www.linkedin.com/in/mohamedkhalil-profile/)
+- **GitHub:** [github.com/mohamedkhalil-data](https://github.com/mohamedkhalil-data)
+- **Email:** [mohamedkhalil_2002@yahoo.com](mailto:mohamedkhalil_2002@yahoo.com)
+- **Location:** Minya, Egypt
 
 ---
-
-## 🎯 Career Goals
-- Data Analyst Internship (BI / Analytics)
-- Freelance dashboard projects
-- Real-world analytics experience
-
----
-
-## 🤝 Connect With Me
-- 💼 LinkedIn: (https://www.linkedin.com/in/mohamed-khalil-52a732340/)
-- 📧 Email: (Midoelmasry@Gmail.com)
-
----
-
-⭐ If you like my work, feel free to explore my repositories and connect!
+*Turning messy data into clear insights.*
